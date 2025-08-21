@@ -1,0 +1,8 @@
+*.pyc
+__pycache__
+**/.vscode/**
+.vscode/
+**/venv
+**/venv/**
+*.bac
+*.ipynb
